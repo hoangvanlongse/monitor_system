@@ -41,8 +41,7 @@ public class OrderController {
                                 .multiply(BigDecimal.valueOf(request.getQuantity()));
                 UUID orderId = UUID.randomUUID();
 
-                logger.info(
-                                "Create order traceId={} productCode={} quantity={} totalAmount={}",
+                logger.info("Create order traceId={} productCode={} quantity={} totalAmount={}",
                                 traceId,
                                 request.getProductCode(),
                                 request.getQuantity(),

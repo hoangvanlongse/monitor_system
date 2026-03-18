@@ -88,7 +88,6 @@ public class AuthController {
         }
 
         @GetMapping("/validate")
-        @PostMapping("/validate")
         public ResponseEntity<Void> validate(HttpServletRequest httpRequest) {
                 String traceId = UUID.randomUUID().toString();
                 String path = httpRequest.getRequestURI();
